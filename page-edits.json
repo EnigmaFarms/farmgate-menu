@@ -1,0 +1,54 @@
+{
+ "boxing": [
+  [
+   "</style>",
+   "/* full Christmas scene */\n.efb .body{background:linear-gradient(#0d2b20,#0a2319 30%,#0b2a1f 70%,#164a37);color:#fff;position:relative;isolation:isolate;overflow:hidden;padding:20px 16px 0}\n.efb .body p{color:#fff}.efb .body small{color:#d5e4db}\n.efb .body>.snow{z-index:-1;opacity:.55}\n.efb .d{background:#114632;box-shadow:0 0 0 2px #2a6b50,0 18px 50px #0006}\n.efb .deals{gap:104px;margin-top:92px}\n.efb .info{margin-bottom:0}\n.efb .str{position:absolute;left:0;top:-74px;width:100%;height:60px;overflow:visible}\n.efb .sd{display:none}\n.efb .lot{display:block;width:calc(100% + 32px);margin:34px -16px 0;height:210px;overflow:visible}\n.efb a.go{background:#ffe465;color:#06140e!important}.efb a.go:focus-visible{outline-color:#fff}\n.efb.done .top{display:none}\n@media(min-width:1220px){.efb .sd{display:block;position:absolute;bottom:-14px;width:150px;height:300px;overflow:visible}.efb .sd.a{left:-164px}.efb .sd.b{right:-164px}.efb .lot{height:290px}}\n</style>"
+  ],
+  [
+   "fill=\"#f4f7f4\"",
+   "fill=\"#0d2b20\""
+  ],
+  [
+   "<div class=\"body\">",
+   "<div class=\"body\"><div class=\"snow\" aria-hidden=\"true\"></div>"
+  ],
+  [
+   "<div class=\"deals\">",
+   "<svg class=\"lot top\" viewBox=\"0 0 1200 240\" preserveAspectRatio=\"xMidYMax slice\" aria-hidden=\"true\"></svg>\n<div class=\"deals\">"
+  ],
+  [
+   "to confirm.</small>",
+   "to confirm.</small>\n<svg class=\"lot\" viewBox=\"0 0 1200 240\" preserveAspectRatio=\"xMidYMax slice\" aria-hidden=\"true\"></svg>"
+  ],
+  [
+   "if(Date.now()>=Date.UTC(2026,11,29,4))",
+   "/* lit trees, gifts and light strings */\nvar C=['#ffe465','#fff6d2','#ffb84d','#e5534a'];\nfunction bulb(x,y,i,z){z=z||1;return '<g class=\"l l'+i%4+'\"><circle cx=\"'+x+'\" cy=\"'+y+'\" r=\"'+8*z+'\" fill=\"'+C[i%4]+'\" opacity=\".22\"/><circle cx=\"'+x+'\" cy=\"'+y+'\" r=\"'+3.2*z+'\" fill=\"'+C[i%4]+'\"/></g>'}\nfunction tree(x,b,h,k){var o='<rect x=\"'+(x-h*.035)+'\" y=\"'+(b-h*.1)+'\" width=\"'+h*.07+'\" height=\"'+h*.1+'\" fill=\"#5b3f22\"/>',j,i,n=k;for(j=3;j>=0;j--){var t=b-h+h*.19*j,e=t+h*.34,w=h*(.13+.075*j);o+='<path d=\"M'+x+' '+t+'L'+(x+w)+' '+e+'Q'+x+' '+(e+h*.05)+' '+(x-w)+' '+e+'Z\" fill=\"'+(j%2?'#1f6b45':'#2a8055')+'\"/><path d=\"M'+(x-w)+' '+e+'Q'+x+' '+(e+h*.05)+' '+(x+w)+' '+e+'L'+(x+w*.8)+' '+(e-h*.05)+'Q'+x+' '+(e+h*.02)+' '+(x-w*.8)+' '+(e-h*.05)+'Z\" fill=\"#eaf4ee\" opacity=\".9\"/>'}\nfor(j=0;j<4;j++)for(i=0;i<=j+1;i++)o+=bulb(x+(i-(j+1)/2)*h*.105,b-h+h*(.2+.19*j)+(i%2?3:0),n++,h/170);\nvar a='',q2;for(i=0;i<10;i++){q2=i*Math.PI/5-Math.PI/2;var R2=h*(i%2?.028:.066);a+=(x+R2*Math.cos(q2)).toFixed(1)+','+(b-h+R2*Math.sin(q2)).toFixed(1)+' '}\nreturn o+'<circle cx=\"'+x+'\" cy=\"'+(b-h)+'\" r=\"'+h*.12+'\" fill=\"#ffe465\" opacity=\".2\"/><polygon points=\"'+a+'\" fill=\"#ffe465\"/>'}\nfunction gift(x,b,w,h,c,d){return '<rect x=\"'+x+'\" y=\"'+(b-h)+'\" width=\"'+w+'\" height=\"'+h+'\" rx=\"3\" fill=\"'+c+'\"/><rect x=\"'+(x-3)+'\" y=\"'+(b-h)+'\" width=\"'+(w+6)+'\" height=\"'+h*.24+'\" rx=\"3\" fill=\"'+c+'\" stroke=\"#0003\"/><rect x=\"'+(x+w*.42)+'\" y=\"'+(b-h)+'\" width=\"'+w*.16+'\" height=\"'+h+'\" fill=\"'+d+'\"/><path d=\"M'+(x+w/2)+' '+(b-h)+'q-20 -20 -22 -6q0 8 22 6q20 -20 22 -6q0 8 -22 6\" fill=\"'+d+'\"/>'}\nvar S='<path d=\"M0 214Q160 190 340 206T700 200T1200 208V241H0Z\" fill=\"#cfe0d8\"/>',f='<path d=\"M0 226Q220 206 470 222T900 218T1200 224V241H0Z\" fill=\"#f4f7f4\"/>';\nvar Z=[[60,150],[190,196],[330,140],[452,180],[600,196],[748,180],[872,138],[1010,200],[1140,150]].map(function(t,i){return tree(t[0],212,t[1],i)}).join('');\nvar G=gift(505,224,40,32,'#b8322b','#ffe465')+gift(660,226,46,28,'#ffe465','#b8322b')+gift(690,227,28,40,'#f4f7f4','#1f6b45')+gift(262,225,44,34,'#f4f7f4','#b8322b')+gift(930,226,42,34,'#b8322b','#fff6d2')+gift(394,227,30,24,'#ffe465','#1f6b45')+gift(800,227,34,26,'#1f8a5b','#ffe465');\n[].forEach.call(R.querySelectorAll('.lot'),function(v){v.innerHTML=S+Z+f+G});\n[].forEach.call(R.querySelectorAll('.d'),function(d,i){var h='',x;for(x=0;x<=900;x+=36)h+=bulb(x,8+40*(1-Math.pow((x%300)/150-1,2))+3,x/36+i,1.5);\nd.insertAdjacentHTML('afterbegin','<svg class=\"str\" viewBox=\"0 0 900 60\" preserveAspectRatio=\"xMidYMid slice\" aria-hidden=\"true\"><path d=\"M0 4Q150 84 300 4T600 4\" fill=\"none\"/><path d=\"M0 6Q150 86 300 6Q450 86 600 6Q750 86 900 6\" fill=\"none\" stroke=\"#2f7d57\" stroke-width=\"3\"/>'+h+'</svg>'+['a','b'].map(function(c,k){return '<svg class=\"sd '+c+'\" viewBox=\"0 0 150 300\" aria-hidden=\"true\">'+tree(75,284,(i+k)%2?165:205,i+k)+'<ellipse cx=\"75\" cy=\"288\" rx=\"72\" ry=\"11\" fill=\"#f4f7f4\"/>'+gift(k?22:88,292,36,28,k?'#b8322b':'#ffe465',k?'#ffe465':'#b8322b')+'</svg>'}).join(''))});\nif(Date.now()>=Date.UTC(2026,11,29,4))"
+  ]
+ ],
+ "farmgate": [
+  [
+   "https://images.squarespace-cdn.com/content/v1/67108e00b0bd49381ce68330/f293fb50-6b6e-46bd-a556-d55ec4de08b0/2.+Halle+Berry.png",
+   "https://cdn.jsdelivr.net/gh/EnigmaFarms/farmgate-menu@ad5571d/img/halle-berry-nug.webp"
+  ],
+  [
+   "https://cdn.jsdelivr.net/gh/EnigmaFarms/farmgate-menu@299b65c/img/modified-grapes-nug.jpg",
+   "https://cdn.jsdelivr.net/gh/EnigmaFarms/farmgate-menu@b1e773b/img/modified-grapes-nug.webp"
+  ],
+  [
+   ".efs .plain .im{display:none}",
+   "/* pre rolls laid over the bud photo */\n.efs .im.rl img{object-fit:contain;padding:3% 20% 31%}.efs .im.rl img.pk{inset:auto 0 5% 0;margin:auto;width:76%;height:auto;padding:0;filter:drop-shadow(0 3px 4px #0005)}.efs .im.rl img.pk.r3{width:46%;margin-right:7%}.efs .im.rl img.pk.st{width:42%;margin-right:7%}.efs .im.rl.no img.pk{inset:0;width:86%;height:100%;object-fit:contain}.efs .im.z.rl:after{bottom:auto;top:10px}\n.efs .plain .im{display:none}"
+  ],
+  [
+   "return '<div class=\"c\">'+(plain?'':r[3]?",
+   "var pk=r[0]!=='Pre Rolls'?'':r[1]==='12 packs'?(r[2]==='Helium'?'st':'rc'):r[1]==='3 packs'&&/nug\\.webp|CHRUNCH/.test(r[3])?'r3':'';\nif(pk)pk='<img class=\"pk '+pk+'\" loading=\"lazy\" src=\"https://cdn.jsdelivr.net/gh/EnigmaFarms/farmgate-menu@b1e773b/img/pre-rolls-'+{st:'12-straight',rc:'12-cones',r3:'3-cones'}[pk]+'.webp\" alt=\"'+(pk==='r3'?3:12)+' pre rolls\">';\nreturn '<div class=\"c\">'+(plain?'':pk&&!r[3]?'<div class=\"im rl no\">'+pk+'</div>':r[3]?"
+  ],
+  [
+   "(png?' ct':'')",
+   "(png?' ct':'')+(pk?' rl':'')"
+  ],
+  [
+   "'?format=500w\" alt=\"'+e(r[2])+'\">'+(r[6]",
+   "'?format=500w\" alt=\"'+e(r[2])+'\">'+pk+(r[6]"
+  ]
+ ]
+}
